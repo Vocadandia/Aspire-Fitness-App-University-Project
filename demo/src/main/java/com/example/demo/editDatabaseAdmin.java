@@ -27,7 +27,7 @@ public class editDatabaseAdmin {
         title.setAlignment(Pos.CENTER);
         title.setStyle("-fx-font-family: 'Courier New';-fx-font-size: 18px;-fx-background-color: #808080; -fx-padding: 10; -fx-border-color: #550000");
         title.setTextFill(Color.BLACK);
-        title.setPrefWidth(140);
+        title.setPrefWidth(220);
         title.setPrefHeight(25);
 
         // Text Fields
@@ -44,29 +44,29 @@ public class editDatabaseAdmin {
         updateBalance.setAlignment(Pos.CENTER);
         updateBalance.setStyle("-fx-font-family: 'Courier New';-fx-font-size: 18px;-fx-background-color: #808080; -fx-padding: 10; -fx-border-color: #550000");
         updateBalance.setTextFill(Color.BLACK);
-        updateBalance.setPrefWidth(140);
+        updateBalance.setPrefWidth(220);
         updateBalance.setPrefHeight(25);
 
         Button updateMembership = new Button("Update Membership");
         updateMembership.setAlignment(Pos.CENTER);
         updateMembership.setStyle("-fx-font-family: 'Courier New';-fx-font-size: 18px;-fx-background-color: #808080; -fx-padding: 10; -fx-border-color: #550000");
         updateMembership.setTextFill(Color.BLACK);
-        updateMembership.setPrefWidth(140);
+        updateMembership.setPrefWidth(220);
         updateMembership.setPrefHeight(25);
 
         Button deleteUser = new Button("Delete User");
         deleteUser.setAlignment(Pos.CENTER);
         deleteUser.setStyle("-fx-font-family: 'Courier New';-fx-font-size: 18px;-fx-background-color: #808080; -fx-padding: 10; -fx-border-color: #550000");
         deleteUser.setTextFill(Color.BLACK);
-        deleteUser.setPrefWidth(140);
+        deleteUser.setPrefWidth(220);
         deleteUser.setPrefHeight(25);
 
-        Label resultLabel = new Label("");
+        Label resultLabel = new Label("Results");
         resultLabel.setAlignment(Pos.CENTER);
         resultLabel.setStyle("-fx-font-family: 'Courier New';-fx-font-size: 18px;-fx-background-color: #808080; -fx-padding: 10; -fx-border-color: #550000");
         resultLabel.setTextFill(Color.BLACK);
-        resultLabel.setPrefWidth(140);
-        resultLabel.setPrefHeight(25);
+        resultLabel.setPrefWidth(220);
+        resultLabel.setPrefHeight(45);
 
         Button goBack = new Button("← Go Back");
         goBack.setAlignment(Pos.CENTER);
@@ -75,7 +75,7 @@ public class editDatabaseAdmin {
         goBack.setPrefWidth(140);
         goBack.setPrefHeight(25);
         goBack.setTranslateX(-175);
-        goBack.setTranslateY(-345);
+        goBack.setTranslateY(-585);
         goBack.setOnAction(e -> {
 
             adminDashboard adminDash = new adminDashboard(stage, username);
@@ -125,7 +125,7 @@ public class editDatabaseAdmin {
         RedLabel1.setStyle("-fx-font-family: 'Courier New';-fx-font-size: 25px;-fx-background-color: #7F0000; -fx-padding: 10; -fx-border-color: #550000");
         RedLabel1.setPrefWidth(500);
         RedLabel1.setPrefHeight(65);
-        RedLabel1.setTranslateY(615);
+        RedLabel1.setTranslateY(647);
         RedLabel1.setMaxWidth(Double.MAX_VALUE);
 
         Label RedLabel2 = new Label("ASPIRE FITNESS");
@@ -134,7 +134,7 @@ public class editDatabaseAdmin {
         RedLabel2.setStyle("-fx-font-family: 'Courier New';-fx-font-size: 25px;-fx-background-color: #7F0000; -fx-padding: 10; -fx-border-color: #550000");
         RedLabel2.setPrefWidth(500);
         RedLabel2.setPrefHeight(65);
-        RedLabel2.setTranslateY(-95);
+        RedLabel2.setTranslateY(-213);
         RedLabel2.setMaxWidth(Double.MAX_VALUE);
 
         editDatabaseVBox.getChildren().addAll(RedLabel1, RedLabel2, title, usernameField, balanceField, membershipField, updateBalance, updateMembership, deleteUser, resultLabel, goBack);
